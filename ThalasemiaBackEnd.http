@@ -1,0 +1,6 @@
+@ThalasemiaBackEnd_HostAddress = http://localhost:5208
+
+GET {{ThalasemiaBackEnd_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
