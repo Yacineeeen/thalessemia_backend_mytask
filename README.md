@@ -6,17 +6,13 @@ ASP.NET Core Web API that stores and serves the medical records of patients with
 
 <img src="https://img.shields.io/badge/Internship-Extech_Clouds_2024-14B8A6?style=flat-square" alt="Internship · Extech Clouds 2024"> <img src="https://img.shields.io/badge/C%23-0B2233?style=flat-square" alt="C#"> <img src="https://img.shields.io/badge/ASP.NET_Core-0B2233?style=flat-square&logo=dotnet&logoColor=5EEAD4" alt="ASP.NET Core"> <img src="https://img.shields.io/badge/EF_Core-0B2233?style=flat-square" alt="EF Core"> <img src="https://img.shields.io/badge/SQL_Server-0B2233?style=flat-square&logo=microsoftsqlserver&logoColor=5EEAD4" alt="SQL Server">
 
-[Demo](#-demo) · [Features](#features) · [Tech stack](#tech-stack) · [Run it locally](#run-it-locally)
+[About](#about) · [Features](#features) · [Tech stack](#tech-stack) · [Run it locally](#run-it-locally)
 
 </div>
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:06131F,50:14B8A6,100:34D399&height=3&section=header" width="100%" alt=""></p>
 
-## 🎬 Demo
-
-> 📸 Screenshots and a demo video are on the way.
-
-<!-- ✏️ TO ADD from "Projects Github": 2–3 screenshots (docs/screenshots/), demo video or live link -->
+## About
 
 Built during my software internship at **Extech Clouds** (Jun – Jul 2024). Frontend: [thalessemia_Frontend_mytaskk](https://github.com/Yacineeeen/thalessemia_Frontend_mytaskk).
 
@@ -40,7 +36,7 @@ dotnet run
 
 Sample requests are in `ThalasemiaBackEnd.http`.
 
-> ✏️ **To fill in:** how the database is created (migration or SQL script) and a screenshot of the Swagger page.
+> No migration or SQL script is included: the database has to be created from the Entity Framework models.
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:06131F,50:14B8A6,100:34D399&height=3&section=header" width="100%" alt=""></p>
 
